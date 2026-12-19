@@ -22,7 +22,7 @@ video {
 h1,
 h2,
 h3 {
-  color: #d89e4d;
+  color: #8a5a14;
   line-height: 1.25;
 }
 
@@ -56,7 +56,7 @@ p {
 header {
   padding: 1em 0;
   color: #ffffff;
-  background-color: #d27b8f;
+  background-color: #a8475e;
 }
 
 .header-content {
@@ -92,14 +92,14 @@ nav a {
   padding: 0.6em 1em;
   text-align: center;
   color: #ffffff;
-  background-color: #6ebdb8;
+  background-color: #17706b;
   text-decoration: none;
   border-radius: 6px;
 }
 
 nav a:hover,
 nav a:focus {
-  background-color: #87d3ce;
+  background-color: #1c7a74;
   text-decoration: underline;
 }
 
@@ -169,7 +169,7 @@ caption {
   margin-bottom: 0.5em;
   font-weight: bold;
   text-align: center;
-  color: #d89e4d;
+  color: #8a5a14;
 }
 
 th,
@@ -181,7 +181,7 @@ td {
 
 thead th {
   color: #ffffff;
-  background-color: #d89e4d;
+  background-color: #8a5a14;
 }
 
 .open-hours {
@@ -192,7 +192,7 @@ thead th {
 footer {
   padding: 1em 0;
   color: #ffffff;
-  background-color: #d27b8f;
+  background-color: #a8475e;
   text-align: center;
   font-size: 0.9em;
 }
