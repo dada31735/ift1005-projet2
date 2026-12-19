@@ -21,7 +21,7 @@ img {
 h1,
 h2,
 h3 {
-  color: blue; /* TODO: Change to real color, same for other colors in the rest of the file */
+  color: coral; /* TODO: Change to real color, same for other colors in the rest of the file */
   line-height: 1.25;
 }
 
@@ -120,6 +120,39 @@ main {
   margin-right: auto;
   padding-top: 1.5em;
   padding-bottom: 2em;
+}
+
+section {
+  margin-bottom: 2em;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+caption {
+  margin-bottom: 0.5em;
+  font-weight: bold;
+  text-align: center;
+  color: coral;
+}
+
+th,
+td {
+  padding: 0.5em 0.6em;
+  border: 1px solid rgba(128, 128, 128, 0.6);
+  text-align: left;
+}
+
+thead th {
+  color: #ffffff;
+  background-color: coral;
+}
+
+#open-hours {
+  vertical-align: middle;
 }
 
 /* Pied de page */
