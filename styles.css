@@ -126,6 +126,12 @@ section {
   margin-bottom: 2em;
 }
 
+.intro {
+  padding: 1.25em;
+  background-color: #faf3f8;
+  border-radius: 8px;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -151,7 +157,7 @@ thead th {
   background-color: coral;
 }
 
-#open-hours {
+.open-hours {
   vertical-align: middle;
 }
 
