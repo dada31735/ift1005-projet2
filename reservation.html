@@ -30,21 +30,25 @@
   <main class="container">
     <h2>Réservation</h2>
     <form method="get" action="reservation.html">
-      <label for="nom">Nom</label>
-      <input type="text" name="nom" id="nom">
-      <label for="courriel">Courriel</label>
-      <input type="email" name="courriel" id="courriel">
-      <label for="nombre">Nombre de personnes</label>
-      <input type="number" name="nombre" id="nombre">
-      <p>Moment de la journée</p>
-      <div class="moments">
+      <fieldset class="infos">
+        <legend>Vos informations</legend>
+        <label for="nom">Nom</label>
+        <input type="text" name="nom" id="nom">
+        <label for="courriel">Courriel</label>
+        <input type="email" name="courriel" id="courriel">
+        <label for="nombre">Nombre de personnes</label>
+        <input type="number" name="nombre" id="nombre">
+      </fieldset>
+
+      <fieldset class="moments">
+        <legend>Moment de la journée</legend>
         <input type="radio" name="moment" id="matin" value="matin">
         <label for="matin">Matin</label>
         <input type="radio" name="moment" id="apres-midi" value="après-midi">
         <label for="apres-midi">Après-midi</label>
         <input type="radio" name="moment" id="soir" value="soir">
         <label for="soir">Soir</label>
-      </div>
+      </fieldset>
 
       <div class="boutons">
         <button type="button" id="verifier">Vérifier</button>
