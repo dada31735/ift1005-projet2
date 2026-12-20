@@ -139,9 +139,13 @@ figure {
 
 .intro-photo {
   margin: 1em 0 0 0;
+  display: flex;
+  justify-content: center;
 }
 
 .intro-photo img {
+  min-width: 175px;
+  max-width: 250px;
   width: 100%;
   border-radius: 8px;
 }
@@ -239,7 +243,8 @@ label {
 }
 
 .boutons p {
-  margin-top: 1em;
+  flex-basis: 100%;
+  margin: 0.5em 0;
   font-weight: normal;
 }
 
@@ -264,6 +269,7 @@ button {
 .boutons {
   margin-top: 1em;
   display: flex;
+  flex-wrap: wrap;
   gap: 0.75em;
 }
 
@@ -350,5 +356,13 @@ legend {
 
   .infos {
     grid-template-columns: 1fr 2fr;
+  }
+
+  .boutons {
+    flex-wrap: nowrap;
+  }
+
+  .boutons p {
+    flex-basis: auto;
   }
 }
