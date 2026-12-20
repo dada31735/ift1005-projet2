@@ -4,15 +4,15 @@ Membres de l'équipe :
 
 Nom et adresse du commerce :
 - Ardella Salon de beauté
-- 6900, Boulevard Décarie #3485, Montréal (Québec) H3X 2T8
+- 6900, boulevard Décarie #3485, Montréal (Québec) H3X 2T8
 
 Outils utilisés :
- - https://www.figma.com/color-picker/ (Aide à la sélection de la palette de couleur en fonction du logo)
- - https://wave.webaim.org/extension/ (permet de vérifier qu'une page est conforme au normes d'accessibilite web) 
+ - https://www.figma.com/color-picker/ (Aide à la sélection de la palette de couleurs en fonction du logo)
+ - https://wave.webaim.org/extension/ (Permet de vérifier qu'une page est conforme aux normes d'accessibilité Web)
  - https://validator.w3.org/ (Validation du code HTML)
  - https://jigsaw.w3.org/css-validator/validator (Validation du code CSS)
 
-Sites Web consultés pour de l'information et des photos (toutes photos utilisées sont sous l'accord du propriétaire)
+Sites Web consultés pour de l'information et des photos (toutes les photos utilisées sont avec l'accord du propriétaire)
 - https://ardellabeautysalon.setmore.com/
 - https://www.facebook.com/people/Ardella-Beauty-Salon/61573012153622/
 - https://www.instagram.com/ardella_beauty/

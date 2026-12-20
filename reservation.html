@@ -34,20 +34,20 @@
       <fieldset class="infos">
         <legend>Vos informations</legend>
         <label for="nom">Nom</label>
-        <input type="text" name="nom" id="nom" class="champ">
+        <input type="text" name="nom" id="nom" class="champ" required>
         <label for="courriel">Courriel</label>
-        <input type="email" name="courriel" id="courriel" class="champ">
+        <input type="email" name="courriel" id="courriel" class="champ" required>
         <label for="nombre">Nombre de personnes</label>
-        <input type="number" min="1" name="nombre" id="nombre" class="champ">
+        <input type="number" name="nombre" id="nombre" class="champ" required>
       </fieldset>
 
       <fieldset class="moments">
         <legend>Moment de la journée</legend>
-        <input type="radio" name="moment" id="matin" value="matin">
+        <input type="radio" name="moment" id="matin" value="matin" required>
         <label for="matin">Matin</label>
-        <input type="radio" name="moment" id="apres-midi" value="après-midi">
+        <input type="radio" name="moment" id="apres-midi" value="après-midi" required>
         <label for="apres-midi">Après-midi</label>
-        <input type="radio" name="moment" id="soir" value="soir">
+        <input type="radio" name="moment" id="soir" value="soir" required>
         <label for="soir">Soir</label>
       </fieldset>
 
