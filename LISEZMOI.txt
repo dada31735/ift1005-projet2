@@ -10,9 +10,9 @@ Outils utilisés :
  - https://www.figma.com/color-picker/ (Aide à la sélection de la palette de couleurs en fonction du logo)
  - https://wave.webaim.org/extension/ (Permet de vérifier qu'une page est conforme aux normes d'accessibilité Web)
  - https://validator.w3.org/ (Validation du code HTML)
- - https://jigsaw.w3.org/css-validator/validator (Validation du code CSS)
+ - https://jigsaw.w3.org/css-validator (Validation du code CSS)
 
-Sites Web consultés pour de l'information et des photos (toutes les photos utilisées sont avec l'accord du propriétaire)
+Sites Web consultés pour de l'information et des photos/vidéos (toutes les photos/vidéos utilisées sont avec l'accord du propriétaire)
 - https://ardellabeautysalon.setmore.com/
 - https://www.facebook.com/people/Ardella-Beauty-Salon/61573012153622/
 - https://www.instagram.com/ardella_beauty/
