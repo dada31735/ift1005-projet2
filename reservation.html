@@ -1,0 +1,62 @@
+<!-- Fait par : Dumitru Gliga (20364289) et Pascal Brunet (20365645) -->
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation | Ardella</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="container header-content">
+      <img src="images/ardella_logo.svg" alt="Logo Ardella" width="100" height="100" id="logo">
+      <div>
+        <h1 class="name">Ardella</h1>
+        <p>Salon de beauté</p>
+      </div>
+    </div>
+    <nav>
+      <ul class="container">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="technologie.html">Technologie?</a></li>
+        <li><a href="reservation.html">Réservation</a></li>
+        <li><a href="infos.html">Informations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Réservation</h2>
+    <form method="get" action="reservation.html">
+      <label for="nom">Nom</label>
+      <input type="text" name="nom" id="nom">
+      <label for="courriel">Courriel</label>
+      <input type="email" name="courriel" id="courriel">
+      <label for="nombre">Nombre de personnes</label>
+      <input type="number" name="nombre" id="nombre">
+      <p>Moment de la journée</p>
+      <div class="moments">
+        <input type="radio" name="moment" id="matin" value="matin">
+        <label for="matin">Matin</label>
+        <input type="radio" name="moment" id="apres-midi" value="après-midi">
+        <label for="apres-midi">Après-midi</label>
+        <input type="radio" name="moment" id="soir" value="soir">
+        <label for="soir">Soir</label>
+      </div>
+
+      <!-- <div class="boutons">
+        <button type="button" id="verifier">Vérifier</button>
+        <button type="submit">Envoyer</button>
+        <p id="message"></p>
+      </div> -->
+    </form>
+  </main>
+
+  <footer>
+    <p class="container">&copy; 2026 Ardella. Tous droits réservés.</p>
+  </footer>
+</body>
+
+</html>

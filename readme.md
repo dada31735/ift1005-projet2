@@ -13,6 +13,6 @@ site web : https://ardella.ca/
 [ ] - script.js qui affiche message (voir tableau dans pdf)
 [ ] - site a au moins 4 pages
 [X] - reactive
-[ ] - une vidéo ou audio (30 secondes max, 10 Mo max)
+[X] - une vidéo ou audio (30 secondes max, 10 Mo max)
 [X] - principes d'accessibilite respectes
 [ ] - LISEZMOI.txt
