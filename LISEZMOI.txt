@@ -9,6 +9,8 @@ Nom et adresse du commerce :
 Outils utilisés :
  - https://www.figma.com/color-picker/ (Aide à la sélection de la palette de couleur en fonction du logo)
  - https://wave.webaim.org/extension/ (permet de vérifier qu'une page est conforme au normes d'accessibilite web) 
+ - https://validator.w3.org/ (Validation du code HTML)
+ - https://jigsaw.w3.org/css-validator/validator (Validation du code CSS)
 
 Sites Web consultés pour de l'information et des photos (toutes photos utilisées sont sous l'accord du propriétaire)
 - https://ardellabeautysalon.setmore.com/
