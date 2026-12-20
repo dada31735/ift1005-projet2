@@ -98,6 +98,7 @@ nav a {
   background-color: #17706b;
   text-decoration: none;
   border-radius: 6px;
+  cursor: pointer;
 }
 
 nav a:hover,
@@ -177,6 +178,7 @@ figcaption {
   text-decoration: none;
   border-radius: 6px;
   font-weight: bold;
+  cursor: pointer;
 }
 
 .bouton:hover,
@@ -241,9 +243,7 @@ label {
   font-weight: normal;
 }
 
-input[type="text"],
-input[type="email"],
-input[type="number"] {
+.champ {
   width: 100%;
   padding: 0.5em;
   border: 1px solid #89394C;

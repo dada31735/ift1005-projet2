@@ -1,11 +1,11 @@
-// <!-- Fait par : Dumitru Gliga (20364289) et Pascal Brunet (20365645) -->
+// Fait par : Dumitru Gliga (20364289) et Pascal Brunet (20365645)
 const bouton = document.getElementById("verifier");
 const message = document.getElementById("message");
 
 bouton.addEventListener("click", verifier);
 
 function verifier() {
-  const n = Number(document.getElementById("nombre").value);
+  const n = document.getElementById("nombre").value;
 
   if (n < 1) {
     message.textContent = "Entrez un nombre d'au moins 1.";
