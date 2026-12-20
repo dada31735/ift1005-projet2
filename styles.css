@@ -22,7 +22,7 @@ video {
 h1,
 h2,
 h3 {
-  color: #8a5a14;
+  color: #6E470C;
   line-height: 1.25;
 }
 
@@ -56,7 +56,7 @@ p {
 header {
   padding: 1em 0;
   color: #ffffff;
-  background-color: #a8475e;
+  background-color: #89394C;
 }
 
 .header-content {
@@ -68,8 +68,11 @@ header {
 
 .name {
   margin-bottom: 0;
-  font-size: 1.35em;
   font-weight: bold;
+}
+
+h1.name {
+  color: white;
 }
 
 #logo {
@@ -163,7 +166,7 @@ figcaption {
   display: inline-block;
   padding: 0.6em 1.2em;
   color: #ffffff;
-  background-color: #a8475e;
+  background-color: #89394C;
   text-decoration: none;
   border-radius: 6px;
   font-weight: bold;
@@ -216,7 +219,7 @@ thead th {
 footer {
   padding: 1em 0;
   color: #ffffff;
-  background-color: #a8475e;
+  background-color: #89394C;
   text-align: center;
   font-size: 0.9em;
 }
